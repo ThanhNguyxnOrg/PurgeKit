@@ -15,7 +15,7 @@
   "dependencies": {
     "@lucide/svelte": "^1.17.0",
     "@tailwindcss/vite": "^4.3.0",
-    "@tauri-apps/api": "~2.12.1",
+    "@tauri-apps/api": "~2.13.0",
     "@tauri-apps/plugin-opener": "~2.7.0",
     "bits-ui": "^2.18.1",
     "tailwindcss": "^4.3.0"
