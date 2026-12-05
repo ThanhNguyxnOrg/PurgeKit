@@ -1,6 +1,6 @@
 <script lang="ts">
   import { Monitor, Terminal, Layers, FileCode, Settings, Zap, FolderSearch, Cpu, HardDrive } from "@lucide/svelte";
-  import { t } from "$lib/i18n.svelte";
+  import { t } from "#lib/i18n.svelte.js";
 
   let { activeTab = $bindable() } = $props();
 

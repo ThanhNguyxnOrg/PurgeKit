@@ -3,7 +3,7 @@
   import { invoke } from "@tauri-apps/api/core";
   import { ShieldAlert, Trash2, CheckCircle2, ShieldCheck, RefreshCw, FolderSearch, CheckSquare, Square } from "@lucide/svelte";
   import { toast } from "../toast.svelte";
-  import { t } from "$lib/i18n.svelte";
+  import { t } from "#lib/i18n.svelte.js";
 
   interface PathEntry {
     value: string;

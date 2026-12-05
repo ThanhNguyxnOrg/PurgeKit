@@ -3,7 +3,7 @@
   import { invoke } from "@tauri-apps/api/core";
   import { Camera, Calendar, ArrowRight, Shield, Layers, RefreshCw, Database, FileText, CheckCircle, Trash2, X, Play, Square, Activity } from "@lucide/svelte";
   import { toast } from "../toast.svelte";
-  import { t } from "$lib/i18n.svelte";
+  import { t } from "#lib/i18n.svelte.js";
 
   interface SnapshotRecord {
     id: string;

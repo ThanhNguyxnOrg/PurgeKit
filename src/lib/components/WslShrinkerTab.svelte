@@ -7,7 +7,7 @@
     Terminal, Settings, ToggleLeft, ToggleRight, X, Play, Info
   } from "@lucide/svelte";
   import { toast } from "../toast.svelte";
-  import { t } from "$lib/i18n.svelte";
+  import { t } from "#lib/i18n.svelte.js";
 
   interface WslDistroInfo {
     id: string;
