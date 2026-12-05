@@ -8,7 +8,7 @@
     Terminal, Settings, ShieldAlert, CheckSquare, Square, HardDrive, Info
   } from "@lucide/svelte";
   import { toast } from "../toast.svelte";
-  import { t } from "$lib/i18n.svelte";
+  import { t } from "#lib/i18n.svelte.js";
 
   interface ProjectFolder {
     path: string;

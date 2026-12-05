@@ -4,7 +4,7 @@
   import { listen } from "@tauri-apps/api/event";
   import { Search, RefreshCw, Trash2, X, CheckSquare, Square, Store, Folder, Database, File, ShieldAlert } from "@lucide/svelte";
   import { toast } from "../toast.svelte";
-  import { t } from "$lib/i18n.svelte";
+  import { t } from "#lib/i18n.svelte.js";
 
   type AppSource = "registry" | "store" | "cli" | "toolchain" | "portable";
 

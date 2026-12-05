@@ -4,7 +4,7 @@
   import { openPath } from "@tauri-apps/plugin-opener";
   import { Terminal, RefreshCw, Trash2, HardDrive, AlertCircle, CheckCircle, FolderOpen, X, Square, CheckSquare, Folder, Database, File, Cpu } from "@lucide/svelte";
   import { toast } from "../toast.svelte";
-  import { t } from "$lib/i18n.svelte";
+  import { t } from "#lib/i18n.svelte.js";
 
   interface DevToolInfo {
     name: string;

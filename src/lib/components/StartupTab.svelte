@@ -3,7 +3,7 @@
   import { invoke } from "@tauri-apps/api/core";
   import { Zap, RefreshCw, Trash2, Search, Check, X, ShieldAlert, Monitor, FileCode, CheckSquare, Square, AlertTriangle } from "@lucide/svelte";
   import { toast } from "../toast.svelte";
-  import { t } from "$lib/i18n.svelte";
+  import { t } from "#lib/i18n.svelte.js";
 
   interface StartupItem {
     id: string;

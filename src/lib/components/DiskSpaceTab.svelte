@@ -6,7 +6,7 @@
   import { FolderOpen, Play, Square, HardDrive, File, Folder, Search, X, ArrowUp, ArrowDown, Upload, Save, History } from "@lucide/svelte";
   import { toast } from "../toast.svelte";
   import { theme } from "../theme.svelte";
-  import { t } from "$lib/i18n.svelte";
+  import { t } from "#lib/i18n.svelte.js";
 
   interface DiskTreeNode {
     name: string;
