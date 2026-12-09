@@ -229,3 +229,16 @@ PurgeKit is specifically designed to go beyond typical Windows uninstallers, ens
 - ci: run Rust safety tests on Windows against temporary data (#63) ([ec17974](https://github.com/ThanhNguyxnOrg/PurgeKit/commit/ec17974acceb838c6763d287b6861589d422dbf0))
 - docs: use real purgekit-cli binary name and lead CLI section with --dry-run (#64) ([4c30505](https://github.com/ThanhNguyxnOrg/PurgeKit/commit/4c30505913045784cb61d821185cca1dd295c3ea))
 
+## [1.5.1] - 2026-12-09
+
+### Other changes
+
+- build(deps): bump the frontend-dependencies group with 4 updates (#67) ([00954cb](https://github.com/ThanhNguyxnOrg/PurgeKit/commit/00954cbc6d0ef79ce4a1a747f05b23c0ee047cd2))
+- build(deps): bump the rust-dependencies group (#66) ([819e21e](https://github.com/ThanhNguyxnOrg/PurgeKit/commit/819e21e5b9ffb3b363781dac50cffb293f961895))
+- build(deps): bump cookie from 0.18.1 to 0.18.3 in /src-tauri (#68) ([7e9a11a](https://github.com/ThanhNguyxnOrg/PurgeKit/commit/7e9a11adb92618f382412d96cd17aad942fa8799))
+- build(deps): bump the frontend-dependencies group with 7 updates (#70) ([4d0945d](https://github.com/ThanhNguyxnOrg/PurgeKit/commit/4d0945d3d43eece12a63be82d07b121cc4c0fcfe))
+- build(deps): bump the rust-dependencies group (#69) ([258b8af](https://github.com/ThanhNguyxnOrg/PurgeKit/commit/258b8afeacf174489f133eaea1b7eff85241f15b))
+- Upgrade SvelteKit and resolve peer dependencies ([a76ce95](https://github.com/ThanhNguyxnOrg/PurgeKit/commit/a76ce95e1cea534eeb2fdb5a8f2b335d5daffdbd))
+- build(deps): bump the frontend-dependencies group with 5 updates (#72) ([c4f93c7](https://github.com/ThanhNguyxnOrg/PurgeKit/commit/c4f93c7671d33d359fb989e4388441957f460226))
+- build(deps): bump the rust-dependencies group (#73) ([c1fca09](https://github.com/ThanhNguyxnOrg/PurgeKit/commit/c1fca093e017aa992faefbf8d2f0637a6ac7ae59))
+
