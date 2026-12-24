@@ -249,3 +249,10 @@ PurgeKit is specifically designed to go beyond typical Windows uninstallers, ens
 - build(deps): bump the frontend-dependencies group with 7 updates (#76) ([99cad60](https://github.com/ThanhNguyxnOrg/PurgeKit/commit/99cad60e1319123a382d925badb070265887076c))
 - build(deps): bump the rust-dependencies group (#75) ([ef565f0](https://github.com/ThanhNguyxnOrg/PurgeKit/commit/ef565f0a5722ebed7b91e64b8d55acf77fc064d2))
 
+## [1.5.3] - 2026-12-23
+
+### Other changes
+
+- build(deps): bump walkdir in /src-tauri in the rust-dependencies group (#78) ([091162b](https://github.com/ThanhNguyxnOrg/PurgeKit/commit/091162bc73c4d3195d80bd5d8373c61b6dc8a4d8))
+- build(deps): bump the frontend-dependencies group with 5 updates (#79) ([408d857](https://github.com/ThanhNguyxnOrg/PurgeKit/commit/408d857a449a997d225d24c496e439b459ab47be))
+
